@@ -1,0 +1,6 @@
+spring:
+  kafka:
+    producer:
+      bootstrap-servers: localhost:9092 # Address of the Kafka brokers
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer # Serializer for message keys
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer # Serializer for message values
